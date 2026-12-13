@@ -27,6 +27,18 @@ indra {
     }
 }
 
+publishing {
+    repositories {
+        maven("https://ci.mg-dev.eu/plugin/repository/everything") {
+            name = "MGDev"
+            credentials(PasswordCredentials::class)
+            authentication {
+                create<BasicAuthentication>("basic")
+            }
+        }
+    }
+}
+
 javadocLinks {
     defaultJavadocProvider = "https://www.javadocs.dev/{group}/{name}/{version}"
     exclude(libs.immutablesValueAnnotations)
