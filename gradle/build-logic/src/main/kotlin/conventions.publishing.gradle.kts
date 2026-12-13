@@ -29,7 +29,7 @@ indra {
 
 publishing {
     repositories {
-        maven("https://ci.mg-dev.eu/plugin/repository/everything") {
+        maven("https://ci.traincarts.net/plugin/repository/everything") {
             name = "MGDev"
             credentials(PasswordCredentials::class)
             authentication {
